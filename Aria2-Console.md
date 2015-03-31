@@ -1,4 +1,4 @@
-> [Admin Tools](https://github.com/Becca4Eva/Aria-Leecher/wiki/Admin-Tools) -> [Aria2 Console](https://github.com/Becca4Eva/Aria-Leecher/wiki/Aria2-Console)
+> [Admin Tools](https://github.com/Becca4Eva/Aria-Leecher/wiki/Admin-Tools) > [Aria2 Console](https://github.com/Becca4Eva/Aria-Leecher/wiki/Aria2-Console)
 
 ## Aria2 Console
 
