@@ -1,4 +1,4 @@
-> Home > About
+> [Home ](https://github.com/Becca4Eva/Aria-Leecher/wiki)> [Talk to us](https://github.com/Becca4Eva/Aria-Leecher/wiki/Talk-to-us)
 
 ## Github
 
