@@ -4,8 +4,8 @@
 * [Aria2 Console](https://github.com/Becca4Eva/Aria-Leecher/wiki/Aria2-Console)
 
 
-**Config**
-* Leech
+**[Config](https://github.com/Becca4Eva/Aria-Leecher/wiki/Config)**
+* [Leech](https://github.com/Becca4Eva/Aria-Leecher/wiki/Leech-Config)
 * App
 * Database
 * Mail
