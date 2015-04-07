@@ -1,4 +1,4 @@
-> [Config](https://github.com/Becca4Eva/Aria-Leecher/wiki/Config) > Leech
+> [Config](https://github.com/Becca4Eva/Aria-Leecher/wiki/Config) > [Leech](https://github.com/Becca4Eva/Aria-Leecher/wiki/Leech-Config)
 
 ## Leech Configuration (`/config/leech.php`)
 
