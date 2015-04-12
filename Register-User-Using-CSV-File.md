@@ -9,6 +9,7 @@ If you need to add many users, you can simply use this option. Just upload your 
 
 ### CSV Format
 You need 4 rows included in your CSV.
+
 1. First name
 
 2. Last name
