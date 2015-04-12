@@ -19,7 +19,9 @@ You need 4 rows included in your CSV.
 
 _(users have to add their E-mail on their first login.)_
 
-_Remember that usernames should be unique so you cannot add multiple users with the same username._
+Remember that usernames should be unique so you cannot add multiple users with the same username.
+
+You can also convert your excel file to CSV. Just save your excel file as a CSV file. (remove the header too!)
 
 ***
 ### Example:
