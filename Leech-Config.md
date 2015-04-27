@@ -34,3 +34,15 @@ Example:
         //'0-255.0-255.0-255.0-255',   // Add as much as you want!
     ),
 ```
+***
+### keep
+
+_Keep Files_
+
+Let Users keep their own files so server won't delete them.
+
+*Options:
+
+`'all'` : all users with any role.
+
+`'admin'` : Only administrators.
