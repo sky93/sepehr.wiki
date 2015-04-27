@@ -41,8 +41,8 @@ _Keep Files_
 
 Let Users keep their own files so server won't delete them.
 
-*Options:
+-Options:
 
-`'all'` : all users with any role.
+`'all'` : all users with any role can keep a files.
 
-`'admin'` : Only administrators.
+`'admin'` : Only administrators are able to keep a file.
