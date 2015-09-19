@@ -10,7 +10,7 @@ If you spot a bug, then please raise an issue in our main GitHub project (`Becca
 
 ## Email
 
-[Becca4Eva@live.com](mailto:Becca4Eva@live.com)
+[Sepehr.Mohaghegh@Hotmail.com](mailto:Sepehr.Mohaghegh@Hotmail.com)
 
 [yaghmaie.p@gmail.com](mailto:yaghmaie.p@gmail.com)
 
